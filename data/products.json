@@ -1,0 +1,13 @@
+[
+  {
+    "id": 2,
+    "title": "Silla",
+    "description": "Silla de madera",
+    "code": "SIL001",
+    "price": 15000,
+    "status": true,
+    "stock": 10,
+    "category": "muebles",
+    "thumbnails": []
+  }
+]
